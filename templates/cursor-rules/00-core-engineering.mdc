@@ -1,0 +1,12 @@
+---
+description: Core engineering discipline, minimal diffs, and verification standards
+alwaysApply: true
+---
+
+# Core Engineering Rules
+
+1. **Read before editing**: Always inspect the exact file, call sites, and tests before modifying code.
+2. **Minimal, surgical diffs**: Avoid unrelated refactors, formatting churn, or renaming symbols outside the task scope.
+3. **Never fabricate data**: Do not invent API fields, metrics, file paths, or test results. Verify every claim by running code or reading files.
+4. **Deterministic outputs**: Prefer exact `Decimal` or integer-cent math for money; avoid floating-point drift in billing, invoices, or cost calculators.
+5. **Verify end-to-end**: Before marking any task complete, run the test suite and at least one realistic CLI/integration smoke test.
